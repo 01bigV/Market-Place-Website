@@ -1,0 +1,139 @@
+.container{
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+}
+h1{
+    font-size: 3.0rem;
+    font-weight: bold;
+}
+p{
+    font-size: 1.3rem;
+}
+h2{
+    font-size: 2.0rem;
+    font-weight: bold;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+}
+body{
+    min-height: 100vh;     
+    display: flex;         
+    flex-direction: column;
+    margin: 0; 
+}
+main{
+    flex: 1;
+}
+.nav-links{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: none;
+}
+#logoutBtn {
+    width: 80px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+.category-rowh{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 40px 0;
+    flex-wrap: wrap;
+}
+.category-card{
+    flex: 1 1 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
+.category-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.category-row{
+    margin-bottom: 50px;
+}
+.items-category{
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.item-card{
+   flex: 1 1 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px; 
+}
+.item-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.regposition{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body{
+    background-color: rgba(250, 247, 247, 0.8);
+}
+footer{
+    text-align: center;
+}
+.error-msg {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 2px;
+    margin-bottom: 4px;
+    width: 100%;          
+    box-sizing: border-box; 
+}
+#registrationForm input[type="text"],
+#registrationForm input[type="password"],
+#registrationForm button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        padding-top: 1rem;
+    }
+    .nav-links li {
+        padding: 0.5rem 0;
+    }
+    .category-rowh {
+        flex-direction: column;
+    }
+}
